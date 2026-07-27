@@ -1,0 +1,11 @@
+:root{
+--text-display-1-size:48px;--text-display-1-line:56px;--text-display-1-weight:600;
+--text-display-2-size:32px;--text-display-2-line:40px;--text-display-2-weight:600;
+--text-h1-size:24px;--text-h1-line:32px;--text-h1-weight:600;
+--text-h2-size:20px;--text-h2-line:28px;--text-h2-weight:500;
+--text-body-lg-size:16px;--text-body-lg-line:26px;--text-body-lg-weight:400;
+--text-body-size:14px;--text-body-line:22px;--text-body-weight:400;
+--text-small-size:12px;--text-small-line:18px;--text-small-weight:400;
+--text-caption-size:11px;--text-caption-line:16px;--text-caption-weight:400;
+--tracking-caption:0.04em;
+}
