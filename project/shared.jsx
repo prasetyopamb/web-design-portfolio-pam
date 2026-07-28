@@ -70,10 +70,10 @@ const hamRef=useRef(null);
 const toggleRef=useRef(null);
 const toggleDark=()=>{const v=!dark;setDark(v);if(window.pamSetDark)window.pamSetDark(v);};
 useEffect(()=>{const f=()=>setScrolled(window.scrollY>8);f();window.addEventListener('scroll',f);return()=>window.removeEventListener('scroll',f);},[]);
-const map={Home:'index.html',Work:'work.html',About:'about.html'};
+const map={Home:'./',Work:'work.html',About:'about.html'};
 useEffect(()=>{
 const brand=document.querySelector('.ds-nav-wrap nav > div:first-child');
-if(brand){brand.style.cursor='pointer';brand.onclick=()=>{window.location.href='index.html';};}
+if(brand){brand.style.cursor='pointer';brand.onclick=()=>{window.location.href='./';};}
 const navEl=document.querySelector('.ds-nav-wrap nav');
 const linksEl=navEl&&navEl.querySelector('div:nth-child(2)');
 if(linksEl&&toggleRef.current&&toggleRef.current.parentElement!==linksEl)linksEl.appendChild(toggleRef.current);

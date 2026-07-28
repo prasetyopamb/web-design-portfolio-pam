@@ -54,7 +54,7 @@ return <React.Fragment>
 <div className="admin-top-inner">
 <div className="admin-title">Content Editor<small>Pam portfolio · edits save to this browser</small></div>
 <div className="admin-actions">
-<a className="abtn ghost" href="index.html" target="_blank" rel="noopener">Open site ↗</a>
+<a className="abtn ghost" href="./" target="_blank" rel="noopener">Open site ↗</a>
 <button className="abtn" onClick={()=>{setData(clone(window.PAM_CONTENT));flash('Changes discarded');}}>Cancel</button>
 <button className="abtn primary" onClick={save}>Save changes</button>
 </div>

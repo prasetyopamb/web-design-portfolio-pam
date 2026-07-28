@@ -7,7 +7,7 @@ return <React.Fragment>
 <div className="notfound-eyebrow reveal">404</div>
 <h1 className="reveal d1">Page not found.</h1>
 <p className="reveal d2">Looks like the page you&rsquo;re looking for has moved, been removed, or never existed.</p>
-<a className="btn reveal d2" href="index.html">Back to home {Ico.arrowUR({s:18})}</a>
+<a className="btn reveal d2" href="./">Back to home {Ico.arrowUR({s:18})}</a>
 <div className="notfound-shrug reveal d3">¯\_(ツ)_/¯</div>
 <div className="notfound-hint reveal d3">Let&rsquo;s start from the beginning.</div>
 </div>
